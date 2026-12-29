@@ -19,6 +19,12 @@ A lightweight, open-source **Android TV / Amazon Fire TV** app and companion roo
 - **Details Screen & Synced Playback:** Selecting an item opens its details page (poster, runtime, overview, and **▶ Play**). Built on **Android Media3 / ExoPlayer** with Direct Play first, automatic HLS transcode fallback, and WebSocket drift correction.
 - **TV-First D-Pad UI:** High-contrast focus states across all screens, auto-focus on your last-used room's **Join** button, and modal text editing so the on-screen keyboard never traps your remote.
 
+## Screenshots
+
+| Home / Room Picker | Library Browser (Next Up) | Show Details |
+| :---: | :---: | :---: |
+| ![Room Picker](screenshots/watchtogether_rooms.png) | ![Library Browser](screenshots/watchtogether_browser.png) | ![Show Details](screenshots/watchtogether_details.png) |
+
 ---
 
 ## Architecture
