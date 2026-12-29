@@ -8,6 +8,9 @@ app/.gradle/
 app/build/
 app/app/build/
 app/local.properties
+app/keystore.properties
+*.jks
+*.keystore
 *.apk
 *.ap_
 *.aab
