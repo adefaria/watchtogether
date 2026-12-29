@@ -1,0 +1,13 @@
+services:
+  watchtogether-server:
+    build: ./server
+    container_name: watchtogether-server
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    volumes:
+      - ./server/data:/data
+    environment:
+      - PORT=8090
+      - DATA_FILE=/data/rooms.json
+      - SEED_ROOMS=WatchTogether

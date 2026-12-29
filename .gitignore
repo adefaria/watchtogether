@@ -1,0 +1,16 @@
+# Node / Server
+server/node_modules/
+server/data/
+*.log
+
+# Android / Gradle
+app/.gradle/
+app/build/
+app/app/build/
+app/local.properties
+*.apk
+*.ap_
+*.aab
+.idea/
+*.iml
+.DS_Store

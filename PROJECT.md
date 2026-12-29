@@ -70,7 +70,7 @@ A lightweight, open-source **Android TV / Fire TV** app and companion room serve
 
 ## Milestones
 
-- [ ] **Phase 1 — Room Server MVP:** WebSocket + REST server with persistent named rooms, play/pause/seek broadcast, and Docker Compose setup.
-- [ ] **Phase 2 — Media Backends:** Implement `MediaBackend` for **Plex** (library browse, search, stream URL) and **Jellyfin** (auth, libraries, stream URL).
-- [ ] **Phase 3 — Android TV / Fire TV App:** Room screen, poster grid browser, and Media3/ExoPlayer integration with drift correction.
+- [x] **Phase 1 — Room Server MVP:** WebSocket + REST server with persistent named rooms, play/pause/seek broadcast, and Docker Compose (`compose.yaml`) setup.
+- [x] **Phase 2 — Media Backends:** Implement `MediaBackend` for **Plex** (library browse, search, stream URL) and **Jellyfin** (auth, libraries, stream URL).
+- [x] **Phase 3 — Android TV / Fire TV App:** Room screen, poster grid browser, and Media3/ExoPlayer integration with drift correction.
 - [ ] **Phase 4 — Field Test & Open Source:** Test across LAN + remote Fire TV, polish UX, add README + MIT license, and publish to GitHub.
